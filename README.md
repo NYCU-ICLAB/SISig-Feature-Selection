@@ -1,4 +1,5 @@
 # SISig-OAX
+[![DOI](https://zenodo.org/badge/github/1459879296.svg)](https://doi.org/10.5281/zenodo.24742999)
 
 **Standalone Orthogonal Array Crossover (OAX) operator for the SISig framework**
 
@@ -27,11 +28,10 @@ Clone the repository and install the dependency:
 
 ```bash
 git clone https://github.com/NYCU-ICLAB/SISig-Feature-Selection.git
-cd SISig-OAX
+cd SISig-Feature-Selection
 python -m pip install -r requirements.txt
 ```
 
-This command assumes that the repository is created under **`vincentyan7461`** with the name **`SISig-OAX`**. If you use a different owner or repository name, update the clone URL. The module can also be imported directly after downloading `sisig_oax.py` and installing NumPy; packaging or installation of the module is not required.
 
 ## Algorithm overview (Supplementary Algorithm S1)
 
